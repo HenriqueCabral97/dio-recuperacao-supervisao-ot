@@ -1,0 +1,11 @@
+caso,politica,perda_s,login_s,retomada_s
+C1,bloqueio_fixo,0,75,110
+C1,resposta_contextual,0,32,50
+C2,bloqueio_fixo,0,55,85
+C2,resposta_contextual,0,32,48
+C3,bloqueio_fixo,0,40,60
+C3,resposta_contextual,0,28,44
+C4,bloqueio_fixo,0,20,36
+C4,resposta_contextual,0,18,32
+C5,bloqueio_fixo,0,11,20
+C5,resposta_contextual,0,15,25
